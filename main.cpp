@@ -1,0 +1,46 @@
+// Вариант 19 (Эллипс).
+#include <iostream>
+#include <cmath> 
+using namespace std;
+const double PI = 3.14159265358979323846;
+// Функции
+// Площадь эллипса: S = pi * a * b
+double ellipseArea(double a, double b) {
+    return PI * a * b;
+}
+// Периметр эллипса (формула Рамануджана): P = pi * (3(a+b) - sqrt((3a+b)(a+3b)))
+double ellipsePerimeter(double a, double b) {
+    return PI * (3 * (a + b) - sqrt((3 * a + b) * (a + 3 * b)));
+}
+int main() {
+    int choice;
+    double a, b;
+
+    do {
+        cout << "\n=== Вариант 19: Эллипс ===\n";
+        cout << "1. Вычислить площадь\n";
+        cout << "2. Вычислить периметр\n";
+        cout << "0. Выход\n";
+        cout << "Выберите пункт: ";
+        cin >> choice;
+
+        switch (choice) {
+        case 1:
+            cout << "Введите полуось a: "; cin >> a;
+            cout << "Введите полуось b: "; cin >> b;
+            cout << "Площадь = " << ellipseArea(a, b) << endl;
+            break;
+        case 2:
+            cout << "Введите полуось a: "; cin >> a;
+            cout << "Введите полуось b: "; cin >> b;
+            cout << "Периметр = " << ellipsePerimeter(a, b) << endl;
+            break;
+        case 0:
+            cout << "Работа завершена.\n";
+            break;
+        default:
+            cout << "Такого пункта нет.\n";
+        }
+    } while (choice != 0);
+    return 0;
+}
