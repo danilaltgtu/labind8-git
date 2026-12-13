@@ -1,4 +1,5 @@
 // Вариант 19 (Эллипс).
+// Выполнил: Русаков Данил, группа ПИ 63
 #include <iostream>
 #include <cmath> 
 using namespace std;
