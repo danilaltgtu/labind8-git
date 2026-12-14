@@ -1,19 +1,26 @@
-// Изменение со второго пк
-// Вариант 19 (Эллипс).
-// Выполнил: Русаков Данил, группа ПИ 63
+// Лабораторная работа № 1. Вариант 19 (Эллипс).
+// Выполнил: [Твоя Фамилия И.О.], группа [Твоя группа]
 #include <iostream>
-#include <cmath> 
+#include <cmath>
+
 using namespace std;
+
+// === ГЛОБАЛЬНЫЕ КОНСТАНТЫ ===
 const double PI = 3.14159265358979323846;
-// Функции
+
+// === РАСЧЕТНЫЕ ФУНКЦИИ ВАРИАНТА ===
+
 // Площадь эллипса: S = pi * a * b
 double ellipseArea(double a, double b) {
     return PI * a * b;
 }
+
 // Периметр эллипса (формула Рамануджана): P = pi * (3(a+b) - sqrt((3a+b)(a+3b)))
 double ellipsePerimeter(double a, double b) {
     return PI * (3 * (a + b) - sqrt((3 * a + b) * (a + 3 * b)));
 }
+
+// === ГЛАВНАЯ ФУНКЦИЯ (МЕНЮ) ===
 int main() {
     int choice;
     double a, b;
@@ -44,5 +51,6 @@ int main() {
             cout << "Такого пункта нет.\n";
         }
     } while (choice != 0);
+
     return 0;
 }
